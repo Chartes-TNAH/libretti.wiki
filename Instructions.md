@@ -7,7 +7,7 @@ CapiTainS est un ensemble d’outils dont l’objectif est de faciliter la citat
 La norme CapiTainS sépare les métadonnées des textes  à proprement parler : les métadonnées sont contenues dans des fichiers __cts__.xml, tandis que les textes encodés se trouvent dans des fichiers .xml dont le nommage est à définir. 
 Le principe de CTS reposant sur les concepts de textgroup (auteur) et de work (oeuvre, ici texte encodé), il faut un fichier __cts__.xml pour chaque textgroup (Offenbach, Gounod, Saint-Saëns, Wagner.....) et un fichier __cts__.xml par texte encodé. 
 
-**- L’écosphère CapiTainS**
+**L’écosphère CapiTainS**
 
 A terme, CapiTainS souhaite développer des logiciels pour faciliter son utilisation. Le système est pyramidal : à la base se trouve la briqueMyCapytain. Il s’agit d’une librairie composée des outils pour utiliser CapiTainS. A partir de cette brique sont développés d’autres outils : Némo, Nautilus. 
 
@@ -72,7 +72,7 @@ La classe a choisi trois niveaux de citation : <div1>, <div2>, <sp>.
 
 ## III. Rendre l'encodage compatible avec la norme CapiTainS
 
-###- Le fichier TEI
+### Le fichier TEI
 
 Pour qu'un fichier TEI soit compatible avec la norme CapiTainS, il doit contenir trois éléments : 
 1. Un **identifiant** : il s'agit de l'urn, qu'on place sur la balise <body/> du document
@@ -87,7 +87,7 @@ Pour qu'un fichier TEI soit compatible avec la norme CapiTainS, il doit contenir
 C'est à la classe de définir sa propre norme. Les identifiants peuvent être sémantiques ou aléatoires. L’avantage des identifiants aléatoires est que quelle que soit la modification/orientation du corpus, l’identifiant n’a pas besoin de changer.
 
 
-2. Un **attribut lang** qu'on place aussi dans la balise <body/> : 
+2. Un **attribut @lang** qu'on place aussi dans la balise <body/> : 
 
     ```xml
 
@@ -97,7 +97,7 @@ C'est à la classe de définir sa propre norme. Les identifiants peuvent être s
 
 3. Un **modèle de citation**, encapsulé dans la balise <encodingDesc/> :
     
-    On peut penser à une œuvre comme à un arbre : le livre contient des poèmes qui contiennent des vers. La hiérarchie TEI doit donc être stable et contenir un système de citation déclaré à base d’xPath. 
+    On peut penser à une œuvre comme à un arbre : le livre contient des poèmes qui contiennent des vers. La hiérarchie TEI doit donc être stable et contenir un système de citation déclaré à base d’Xpath. 
     
 
     Puisque nous avons choisit le même encodage, cette partie est la même pour tous :
@@ -153,8 +153,9 @@ C'est à la classe de définir sa propre norme. Les identifiants peuvent être s
     ```
 
 
-###Les métadonnées
-** Les métadonnées liées à l'auteur**
+### Les métadonnées
+
+**Les métadonnées liées à l'auteur**
 Le fichier __cts__.xml lié à l'auteur contient l'encodage suivant : 
 ```xml
 <ti:textgroup xmlns:ti="http://chs.harvard.edu/xmlns/cts" urn="urn:cts:libOp:viaf[n°auteur]">
@@ -163,7 +164,7 @@ Le fichier __cts__.xml lié à l'auteur contient l'encodage suivant :
 ```
 où ti: est le nom de domaine défini par la norme CapiTainS pour les fichiers de métadonnées.
 
-** Les métadonnées liées au texte encodé**
+**Les métadonnées liées au texte encodé**
 Le fichier __cts__.xml lié à une oeuvre contient l'encodage suivant : 
 ```xml
 <ti:work xmlns:ti="http://chs.harvard.edu/xmlns/cts"
@@ -189,7 +190,7 @@ et la balise description : Balisage sémantique de Nom_opéra  par la promo TNAH
 
 **NB** : pour vérifier la compatibilité des fichiers avec la norme, le site CapiTainS.org propose une interface de test à l'adresse suivante : https://capitains-validator.herokuapp.com/analysis
 
-** L'organisation et le nommage des fichiers **
+**L'organisation et le nommage des fichiers**
 
 
 Les dossiers doivent être nommés selon le bout d'URN correspondant: ainsi le dossier d'auteur prendra comme nom viaf[n°auteur], même principe pour le work et le nommage du fichier final: voir la doc Capitains sur la structure des dossiers :http://capitains.org/pages/guidelines#directory-structure 
