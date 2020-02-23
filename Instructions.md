@@ -48,10 +48,10 @@ La classe a choisi trois niveaux de citation : <div1>, <div2>, <sp>.
          <castList>
             <castItem/>
          </castList>
-         <div1 type="act" n="1">
+         <div type="act" n="1">
             <head>Acte premier</head>
             <stage><p>Indications scéniques (Optionnel).</p></stage>
-            <div2 type="scene | part | tableau" n="1">
+            <div type="scene | part | tableau" n="1">
                <head>Scene première</head>
                <stage>Indications scéniques (Optionnel).</stage> 
                <sp n="1">
@@ -62,8 +62,8 @@ La classe a choisi trois niveaux de citation : <div1>, <div2>, <sp>.
                   </stage>
                   <l>Réplique.</l>
                </sp>
-            </div2>
-         </div1>
+            </div>
+         </div>
       </body>
    </text>
 </TEI>
